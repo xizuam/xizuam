@@ -31,7 +31,7 @@
       <b>🎮 Games &amp; Connections</b><br>
       <a href="#"><img src="https://img.shields.io/badge/Valorant-FF4655?style=flat-square&logo=valorant&logoColor=white" height="24" alt="Valorant" /></a>
       <a href="#"><img src="https://img.shields.io/badge/Roblox-000000?style=flat-square&logo=roblox&logoColor=white" height="24" alt="Roblox" /></a>
-      <a href="#"><img src="https://img.shields.io/badge/Limbus_Company-7A0C12?style=flat-square&logo=steam&logoColor=FFD700" height="24" alt="Limbus Company" /></a>
+      <a href="#"><img src="https://img.shields.io/badge/Limbus_Company-7A0C12?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZENzAwIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjE0IiByPSI3LjUiLz48cGF0aCBkPSJNMTIgMTAuNVYxNGwyLjUgMiIvPjxwYXRoIGQ9Ik0xMiAyYy0xLjggMi4yLTMgMy42LTMgNS4yYTMgMyAwIDAgMCA2IDBDMTUgNS42IDEzLjggNC4yIDEyIDJ6IiBmaWxsPSIjRkY0NTAwIiBzdHJva2U9IiNGRkQ3MDAiIHN0cm9rZS13aWR0aD0iMS41Ii8%2BPC9zdmc%2B" height="24" alt="Limbus Company" /></a>
       <hr>
       <div align="center">
         <sub><i>⚡ Open to learn &amp; collaborate</i></sub>
