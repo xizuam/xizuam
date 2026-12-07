@@ -38,7 +38,7 @@
     </td>
     <td width="700" valign="top">
       <a href="https://github.com/xizuam">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=58A6FF&vCenter=true&width=500&lines=Hi+there%2C+I'm+Xizuam+%F0%9F%91%8B;Informatics+Engineering+Student;Python+%26+Web+Development+Enthusiast;%E2%99%AA" alt="Typing SVG" />
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=58A6FF&vCenter=true&width=500&lines=Hi+there%2C+I'm+Xizuam+%F0%9F%91%8B;Informatics+Engineering+Student;Python+%26+Web+Development+Enthusiast" alt="Typing SVG" />
       </a>
       <h3>👋 About Me</h3>
       <ul>
