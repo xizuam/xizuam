@@ -8,7 +8,7 @@
     <td width="300" valign="top">
       <div align="center">
         <img src="https://avatars.githubusercontent.com/u/156681689?v=4" width="145" style="border-radius: 12px;" alt="Foto Profil xizuam" />
-        <h2>Naufal</h2>
+        <h2>Xizuam</h2>
         <p><i>Informatics Engineering <br> Mili </i></p>
       </div>
       <hr>
