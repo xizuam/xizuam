@@ -26,7 +26,7 @@
       <b>🤖 AI Tools</b><br>
       <a href="#"><img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" height="24" alt="Gemini" /></a>
       <a href="#"><img src="https://custom-icon-badges.demolab.com/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white" height="24" alt="ChatGPT" /></a>
-      <a href="#"><img src="https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logo=anthropic&logoColor=white" height="24" alt="Claude AI" /></a>
+      <a href="#"><img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" height="24" alt="Claude AI" /></a>
       <br><br>
       <b>🎮 Games &amp; Connections</b><br>
       <a href="#"><img src="https://img.shields.io/badge/Valorant-FF4655?style=flat-square&logo=valorant&logoColor=white" height="24" alt="Valorant" /></a>
