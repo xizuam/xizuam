@@ -1,5 +1,4 @@
 <!-- ✏️ EDIT NAMA TAMPILAN -->
-  <h2 align="center">Naufal</h2>
   <p align="center">
     <sub><b>@xizuam</b></sub>
   </p>
@@ -9,7 +8,6 @@
   <!-- ✏️ EDIT JURUSAN / BIO SINGKAT / MUSIK FAVORIT -->
   <p align="center">
     <i>Informatics Engineering</i><br />
-    <i>🎵 radiohead / laufey</i>
   </p>
 
   <hr />
