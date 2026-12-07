@@ -14,10 +14,6 @@
       <hr>
       <b>💻 Tech Stack</b><br>
       <a href="#"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /></a>
-      <a href="#"><img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /></a>
-      <a href="#"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /></a>
-      <a href="#"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /></a>
-      <a href="#"><img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /></a>
       <a href="#"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /></a>
       <br><br>
       <b>🤖 AI Tools</b><br>
@@ -28,11 +24,10 @@
       <b>🎮 Games &amp; Connections</b><br>
       <a href="#"><img src="https://img.shields.io/badge/Valorant-FF4655?style=flat-square&logo=valorant&logoColor=white" /></a><br>
       <a href="#"><img src="https://img.shields.io/badge/Roblox-000000?style=flat-square&logo=roblox&logoColor=white" /></a><br>
-      <a href="#"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" /></a>
     </td>
     <td width="700" valign="top">
       <a href="https://github.com/xizuam">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&vCenter=true&width=480&lines=Hi+there%2C+I'm+Naufal+(xizuam)+%F0%9F%91%8B;Informatics+Engineering+Student;Welcome+to+My+GitHub+Profile!" alt="Typing SVG" />
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&vCenter=true&width=480&lines=Hi+there%2C+I'm+xizuam+%F0%9F%91%8B;Informatics+Engineering+Student;Welcome+to+My+GitHub+Profile!" alt="Typing SVG" />
       </a>
       <h3>👋 About Me</h3>
       <ul>
