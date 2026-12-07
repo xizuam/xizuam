@@ -31,6 +31,7 @@
       <b>🎮 Games &amp; Connections</b><br>
       <a href="#"><img src="https://img.shields.io/badge/Valorant-FF4655?style=flat-square&logo=valorant&logoColor=white" height="24" alt="Valorant" /></a>
       <a href="#"><img src="https://img.shields.io/badge/Roblox-000000?style=flat-square&logo=roblox&logoColor=white" height="24" alt="Roblox" /></a>
+      <a href="#"><img src="https://img.shields.io/badge/Limbus_Company-7A0C12?style=flat-square&logo=steam&logoColor=FFD700" height="24" alt="Limbus Company" /></a>
       <hr>
       <div align="center">
         <sub><i>⚡ Open to learn &amp; collaborate</i></sub>
