@@ -14,7 +14,6 @@
         <h2>Xizuam</h2>
         <p>
           <i>Informatics Engineering</i><br>
-          <i>🎧 Mili</i>
         </p>
         <a href="https://github.com/xizuam?tab=followers"><img src="https://img.shields.io/github/followers/xizuam?label=Followers&style=flat-square&color=238636&logo=github" alt="Followers" /></a>
         <img src="https://komarev.com/ghpvc/?username=xizuam&label=Views&color=58A6FF&style=flat-square" alt="Profile Views" />
@@ -39,7 +38,7 @@
     </td>
     <td width="700" valign="top">
       <a href="https://github.com/xizuam">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=58A6FF&vCenter=true&width=500&lines=Hi+there%2C+I'm+Xizuam+%F0%9F%91%8B;Informatics+Engineering+Student;Python+%26+Web+Development+Enthusiast;%E2%99%AA+Coding+with+Mili+on+Repeat+%E2%99%AA" alt="Typing SVG" />
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=58A6FF&vCenter=true&width=500&lines=Hi+there%2C+I'm+Xizuam+%F0%9F%91%8B;Informatics+Engineering+Student;Python+%26+Web+Development+Enthusiast;%E2%99%AA" alt="Typing SVG" />
       </a>
       <h3>👋 About Me</h3>
       <ul>
