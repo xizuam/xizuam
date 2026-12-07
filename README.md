@@ -24,12 +24,10 @@
       <a href="#"><img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" /></a>
       <a href="#"><img src="https://img.shields.io/badge/chatGPT-412991?style=flat-square&logoColor=white" /></a>
       <a href="#"><img src="https://img.shields.io/badge/Claude_AI-D97757?style=flat-square&logo=anthropic&logoColor=white" /></a>
-      <a href="#"><img src="https://img.shields.io/badge/GROK_AI-000000?style=flat-square&logoColor=white" /></a>
       <br><br>
       <b>🎮 Games &amp; Connections</b><br>
       <a href="#"><img src="https://img.shields.io/badge/Valorant-FF4655?style=flat-square&logo=valorant&logoColor=white" /></a><br>
       <a href="#"><img src="https://img.shields.io/badge/Roblox-000000?style=flat-square&logo=roblox&logoColor=white" /></a><br>
-      <a href="#"><img src="https://img.shields.io/badge/Minecraft-2E7D32?style=flat-square&logoColor=white" /></a><br>
       <a href="#"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" /></a>
     </td>
     <td width="700" valign="top">
@@ -44,9 +42,11 @@
       </ul>
       <h3>🚀 Current Projects</h3>
       <ul>
-        <li>🧩 <a href="https://github.com/xizuam/mini_project"><b>ESCAPE ROOM SIMULATOR</b></a> - Simulator puzzle escape room interaktif berbasis CLI (Python)</li>
+        <li>🧩 <a href="https://github.com/xizuam/Escape-Room-Puzzle-Simulator"><b>ESCAPE ROOM SIMULATOR</b></a> - Simulator puzzle escape room interaktif berbasis CLI (Python)</li>
+        <!--
         <li>📚 <a href="https://github.com/xizuam"><b>NAMA_PROJECT_1</b></a> - Deskripsi singkat project pertamamu (misal: Website baca komik / portofolio)</li>
         <li>🎓 <a href="https://github.com/xizuam"><b>NAMA_PROJECT_2</b></a> - Deskripsi singkat project keduamu (misal: Website sistem informasi kampus)</li>
+        -->
       </ul>
       <h3>📊 GitHub Stats</h3>
       <p>
@@ -54,10 +54,10 @@
         <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=xizuam&theme=github_dark" width="48%" alt="Top Languages" />
       </p>
       <h3>📱 Media Sosial Saya</h3>
-      <a href="https://www.instagram.com/USERNAME_IG/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
-      <a href="https://www.tiktok.com/@USERNAME_TIKTOK"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white" /></a>
-      <a href="https://www.linkedin.com/in/USERNAME_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logoColor=white" /></a>
-      <a href="mailto:EMAIL_KAMU@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+      <a href="https://www.instagram.com/naufalxzm/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
+      <a href="https://www.tiktok.com/@xizuam"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white" /></a>
+      <a href="https://www.linkedin.com/in/naufal-anggoro/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logoColor=white" /></a>
+      <a href="mailto:xizuam@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
       <a href="https://github.com/xizuam"><img src="https://komarev.com/ghpvc/?username=xizuam&label=Views&color=58A6FF&style=flat-square" /></a>
     </td>
   </tr>
